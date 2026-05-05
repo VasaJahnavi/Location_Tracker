@@ -1,4 +1,4 @@
-body {
+/* body {
     font-family: Arial, sans-serif;
     text-align: center;
     background: #f4f4f4;
@@ -20,4 +20,68 @@ button {
     width: 90%;
     margin: auto;
     border-radius: 10px;
+} */
+
+/* Top Search Bar */
+.top-bar {
+position: fixed;
+top: 10px;
+left: 50%;
+transform: translateX(-50%);
+width: 90%;
+display: flex;
+background: white;
+border-radius: 30px;
+padding: 8px;
+z-index: 1000;
+box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.top-bar input {
+flex: 1;
+border: none;
+outline: none;
+font-size: 16px;
+padding-left: 10px;
+}
+
+.top-bar button {
+border: none;
+background: #1a73e8;
+color: white;
+border-radius: 50%;
+width: 40px;
+height: 40px;
+cursor: pointer;
+}
+
+/* Map */
+#map {
+height: 100vh;
+width: 100%;
+}
+
+/* Footer */
+.footer {
+position: fixed;
+bottom: 0;
+width: 100%;
+height: 60px;
+background: #111;
+display: flex;
+justify-content: space-around;
+align-items: center;
+color: #bbb;
+z-index: 1000;
+}
+
+.footer-item {
+text-align: center;
+font-size: 14px;
+cursor: pointer;
+}
+
+.footer-item.active {
+color: #1a73e8;
+font-weight: bold;
 }

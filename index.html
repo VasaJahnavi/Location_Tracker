@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -19,5 +19,41 @@
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="script.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Live Location App</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Leaflet CSS -->
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+
+<!-- Top Search Bar -->
+<div class="top-bar">
+<input type="text" id="searchInput" placeholder="Search here">
+<button onclick="searchLocation()">🔍</button>
+</div>
+
+<!-- Map -->
+<div id="map"></div>
+
+<!-- Bottom Footer -->
+<div class="footer">
+<div class="footer-item active" onclick="setMode('explore')">📍 Explore</div>
+<div class="footer-item" onclick="setMode('you')">👤 You</div>
+</div>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
 </body>
 </html>
